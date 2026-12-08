@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+*.sqlite*
+*.safetensors
+*.parquet
+*.incomplete
+private/
+reproduced/
+model_cache/
+reproduced_v23/
+.venv/
+checks/risk_baselines.csv

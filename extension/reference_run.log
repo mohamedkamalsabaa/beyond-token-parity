@@ -1,0 +1,15 @@
+PASS HuggingFaceTB/SmolLM3-3B tydi
+PASS HuggingFaceTB/SmolLM3-3B xnli
+PASS HuggingFaceTB/SmolLM3-3B xquad
+PASS Qwen/Qwen2.5-1.5B-Instruct tydi
+PASS Qwen/Qwen2.5-1.5B-Instruct xnli
+PASS Qwen/Qwen2.5-1.5B-Instruct xquad
+PASS Qwen/Qwen2.5-7B-Instruct tydi
+PASS Qwen/Qwen2.5-7B-Instruct xnli
+PASS Qwen/Qwen2.5-7B-Instruct xquad
+PASS Qwen/Qwen3-4B tydi
+PASS Qwen/Qwen3-4B xnli
+PASS Qwen/Qwen3-4B xquad
+PASS meta-llama/Llama-3.1-8B-Instruct tydi
+PASS meta-llama/Llama-3.1-8B-Instruct xnli
+PASS meta-llama/Llama-3.1-8B-Instruct xquad

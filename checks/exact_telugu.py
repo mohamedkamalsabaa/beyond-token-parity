@@ -1,0 +1,3 @@
+import argparse,pandas as pd,numpy as np
+from pathlib import Path
+p=argparse.ArgumentParser();p.add_argument('ledger',type=Path);a=p.parse_args();d=pd.read_csv(a.ledger,keep_default_na=False);d=d[(d.model=='meta-llama/Llama-3.1-8B-Instruct')&(d.task=='tydi')&(d.arm=='english')&(d.split=='test')&(d.language=='te')];c=d.cost.to_numpy();y=d.correct.to_numpy();n=len(c);b=727;assert sum(sorted(c)[:3])>b;A=(c[:,None]+c[None,:]<=b)&~np.eye(n,dtype=bool);F=int(np.sum(y*(c<=b)));H=int(np.sum(A*(1-y[:,None])*y[None,:]));S=int(np.sum(A*y[None,:]));assert (n,y.sum(),F,H,S)==(100,65,15,5,9);print('F',F,'H',H,'second successes',S,'exact risk',1-F/n-H/(n*(n-1)),'exact utility',(F/n+S/(n*(n-1)))/n)

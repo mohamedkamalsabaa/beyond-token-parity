@@ -1,0 +1,16 @@
+{
+  "source_audit_complete": true,
+  "tokenizer_audit_complete": true,
+  "tokenizer_audit": {
+    "expected_rows": 78100,
+    "expected_arms": 50,
+    "checked_rows": 78100,
+    "matched_rows": 78100,
+    "mismatches": 0,
+    "checked_arms": 50,
+    "errors": 0,
+    "complete": true,
+    "output_token_reconstruction": "not possible exactly from decoded text; no generation repeated"
+  },
+  "complete": true
+}

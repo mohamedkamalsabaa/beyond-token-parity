@@ -1,0 +1,37 @@
+{
+  "version": "v08-sdpa-memory-fix",
+  "config": {
+    "n_ty": 100,
+    "n_con": 50,
+    "stats": {
+      "R": 10000,
+      "B": 5000,
+      "P": 4999,
+      "F": 500,
+      "steps": 60,
+      "boot_orders": 48,
+      "perm_orders": 64
+    }
+  },
+  "code_hash": {
+    "pilot.py": "a20cf2e7dae5b97ff261b0ee0dcc418830fd473a08d9669b89d8a45233eb8e70",
+    "runner.py": "aaedaee48408a77d6b7583ab6d32780557f889a4059ae7f7027b61423c7f0b8b",
+    "runner_legacy.py": "23d8523fa0a81288d748136c445e3052d25b568ce7bda5e4bd88f0bb0397056e",
+    "evaluate.py": "041d85657607509bc5892e276dbb4377ef9ae6e16befcfe1439586f90e408c96",
+    "make_summary.py": "d61568d7ce3f772c57049ec910592d1904627452d18d47482498c28e1c92a6f4",
+    "full_audit.py": "051c35f443320e5f15392e196bf23f2fd480ba628e97d9700d0d13443863f1cc",
+    "test_runner.py": "6a4d2c9c85c99a4f2bde07933a1a25b8906ab3d9176c26bd4317b2daac75260f",
+    "runner_arabic.py": "60d554b20924eb163f59194596b675b98516d1821982f17d936598549b505315",
+    "native_audit.py": "b02129c75b67b382cd5c7c1012f4c2f011ec90bca835fc0481537718e5690f00",
+    "meter_audit.py": "16335d0a45c9cade3d5ce8f4b9539e37deff668c79751e7e84e1c73d05b7b92d",
+    "test_full_audit.py": "00e2541004db63a2c76c8b16530078fd992b41b12545415e9b9d1a14061f878c",
+    "test_meter_audit.py": "f1379c99b64f4b56319550f12656e2b88e35a5bb1624b9e87e918d51d1b1f87c",
+    "test_theory_extra.py": "96458067267e46cb1bbc166a126315c418ae731ab20613c9d2cfe5a7b3bf39e8",
+    "test_core.py": "4d1992a86dd1fd4f36795c63b044080adc361f3936089a0317fc5a4f11b33095",
+    "expand.py": "445360100f69b9d2b277b04efc4f6224bb3e9885789902af1c15047705ef273a",
+    "analysis.py": "02da4b0dfcf94545062826c85be59279953bb9b2d10e5ace85c5c5549e0952e3",
+    "test_expansion.py": "f3b3ce3927a040d9f00c33702d2dad035bdd35dda01376a3af5b12cd7efffa47"
+  },
+  "planned_new_predictions": 41140,
+  "old_predictions": 36960
+}

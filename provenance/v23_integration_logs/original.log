@@ -1,0 +1,16 @@
+PASS Qwen/Qwen3-4B xnli table, curves, policies, replicate summaries, sampled re-execution
+PASS Qwen/Qwen3-4B xquad table, curves, policies, replicate summaries, sampled re-execution
+PASS Qwen/Qwen3-4B tydi table, curves, policies, replicate summaries, sampled re-execution
+PASS Qwen/Qwen2.5-1.5B-Instruct xnli table, curves, policies, replicate summaries, sampled re-execution
+PASS Qwen/Qwen2.5-1.5B-Instruct xquad table, curves, policies, replicate summaries, sampled re-execution
+PASS Qwen/Qwen2.5-1.5B-Instruct tydi table, curves, policies, replicate summaries, sampled re-execution
+PASS Qwen/Qwen2.5-7B-Instruct xnli table, curves, policies, replicate summaries, sampled re-execution
+PASS Qwen/Qwen2.5-7B-Instruct xquad table, curves, policies, replicate summaries, sampled re-execution
+PASS Qwen/Qwen2.5-7B-Instruct tydi table, curves, policies, replicate summaries, sampled re-execution
+PASS HuggingFaceTB/SmolLM3-3B xnli table, curves, policies, replicate summaries, sampled re-execution
+PASS HuggingFaceTB/SmolLM3-3B xquad table, curves, policies, replicate summaries, sampled re-execution
+PASS HuggingFaceTB/SmolLM3-3B tydi table, curves, policies, replicate summaries, sampled re-execution
+PASS meta-llama/Llama-3.1-8B-Instruct xnli table, curves, policies, replicate summaries, sampled re-execution
+PASS meta-llama/Llama-3.1-8B-Instruct xquad table, curves, policies, replicate summaries, sampled re-execution
+PASS meta-llama/Llama-3.1-8B-Instruct tydi table, curves, policies, replicate summaries, sampled re-execution
+TABLE NUMERIC CELLS: 575 REEXECUTED: 90 LOO: 40

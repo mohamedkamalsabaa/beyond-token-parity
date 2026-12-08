@@ -1,0 +1,3 @@
+# License scope
+
+The proposed MIT license in `LICENSE` applies only to original software authored for this project in `code/`, `checks/` and `runtime_patches/`, to the extent that the copyright holder is authorized to license it. Third-party material is excluded and remains subject to its own terms. The MIT license is not a blanket license for `results/`, `provenance/`, `tables/`, `figures/`, datasets, model weights, or upstream model/tokenizer assets. See `THIRD_PARTY_NOTICES.md`. Numerical artifacts are included for research verification; their public redistribution and reuse terms require the rights holder's approval. Keep the full bundle private until that approval is obtained.

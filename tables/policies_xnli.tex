@@ -1,0 +1,16 @@
+\begin{table}[t]
+\caption{XNLI held-out worst/mean utility in percent for all primary-grid policies.}\label{tab:policies_xnli}
+\centering\scriptsize
+\begin{tabular}{lrrrrr}\toprule
+Policy & Qwen3 & Qwen 1.5B & Qwen 7B & SmolLM3 & Llama 8B \\ \midrule
+equal & 4.07/7.24 & 3.55/6.48 & 3.84/6.94 & 3.60/4.96 & 3.41/5.13 \\
+cost\_proportional & 5.05/6.86 & 4.31/6.11 & 4.81/6.55 & 3.60/4.92 & 4.29/5.04 \\
+cost\_per\_success & 5.34/6.74 & 4.60/5.79 & 5.20/6.29 & 3.85/4.78 & 3.90/4.97 \\
+utilitarian & 0.00/10.17 & 0.00/9.49 & 0.00/9.99 & 0.00/6.68 & 0.00/6.45 \\
+maxmin & 5.34/6.74 & 4.60/5.90 & 5.74/6.44 & 3.85/4.81 & 4.19/5.00 \\
+maxmin\_99pct\_mean & 5.12/7.21 & 4.13/6.60 & 4.46/6.97 & 3.65/4.98 & 3.90/5.08 \\
+aggregate\_same\_solver & 5.12/7.21 & 4.13/6.60 & 4.46/6.97 & 3.65/4.98 & 3.90/5.08 \\
+no\_harm\_calibration & 4.07/7.24 & 3.55/6.48 & 3.84/6.94 & 3.60/4.96 & 3.41/5.13 \\
+robust & 4.07/7.24 & 3.55/6.48 & 3.84/6.94 & 3.60/4.96 & 3.41/5.13 \\
+\bottomrule\end{tabular}
+\end{table}

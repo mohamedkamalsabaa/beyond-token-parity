@@ -1,0 +1,59 @@
+F 15 H 5 second successes 9 exact risk 0.8494949494949495 exact utility 0.0015090909090909091
+PASS HuggingFaceTB/SmolLM3-3B tydi
+PASS HuggingFaceTB/SmolLM3-3B xnli
+PASS HuggingFaceTB/SmolLM3-3B xquad
+PASS Qwen/Qwen2.5-1.5B-Instruct tydi
+PASS Qwen/Qwen2.5-1.5B-Instruct xnli
+PASS Qwen/Qwen2.5-1.5B-Instruct xquad
+PASS Qwen/Qwen2.5-7B-Instruct tydi
+PASS Qwen/Qwen2.5-7B-Instruct xnli
+PASS Qwen/Qwen2.5-7B-Instruct xquad
+PASS Qwen/Qwen3-4B tydi
+PASS Qwen/Qwen3-4B xnli
+PASS Qwen/Qwen3-4B xquad
+PASS meta-llama/Llama-3.1-8B-Instruct tydi
+PASS meta-llama/Llama-3.1-8B-Instruct xnli
+PASS meta-llama/Llama-3.1-8B-Instruct xquad
+all 10775
+interpolated max 0.3321565136886655 mean 0.0014531349307495133 case {'model': 'meta-llama/Llama-3.1-8B-Instruct', 'task': 'tydi', 'language': 'te', 'budget': 727, 'Z': 0.8513999999999999, 'interpolated': 0.5192434863113344}
+floor max 0.2299 mean 0.0008956552021367176 case {'model': 'Qwen/Qwen2.5-7B-Instruct', 'task': 'tydi', 'language': 'bn', 'budget': 720, 'Z': 0.7701, 'floor': 1.0}
+nearest max 0.5014 mean 0.0015429723968933273 case {'model': 'meta-llama/Llama-3.1-8B-Instruct', 'task': 'tydi', 'language': 'te', 'budget': 727, 'Z': 0.8513999999999999, 'nearest': 0.35}
+cost_distribution max 0.0984399999999992 mean 0.00026969239971593107 case {'model': 'HuggingFaceTB/SmolLM3-3B', 'task': 'tydi', 'language': 'te', 'budget': 842, 'Z': 0.8472, 'cost_distribution': 0.9456399999999991}
+parallel 7985
+interpolated max 0.12272994228825884 mean 0.0005499786180443181 case {'model': 'Qwen/Qwen3-4B', 'task': 'xquad', 'language': 'hi', 'budget': 1745, 'Z': 0.4546, 'interpolated': 0.33187005771174116}
+floor max 0.12040000000000006 mean 0.0003569946954332075 case {'model': 'Qwen/Qwen3-4B', 'task': 'xquad', 'language': 'hi', 'budget': 1745, 'Z': 0.4546, 'floor': 0.5750000000000001}
+nearest max 0.15793819095477396 mean 0.0005584709667181065 case {'model': 'Qwen/Qwen3-4B', 'task': 'xquad', 'language': 'el', 'budget': 1745, 'Z': 0.47030000000000005, 'nearest': 0.3123618090452261}
+cost_distribution max 0.01852814828171101 mean 8.716472362198209e-05 case {'model': 'HuggingFaceTB/SmolLM3-3B', 'task': 'xquad', 'language': 'th', 'budget': 1769, 'Z': 0.6463, 'cost_distribution': 0.664828148281711}
+primary 175
+interpolated max 0.039870119060840536 mean 0.002178898506318553 case {'model': 'HuggingFaceTB/SmolLM3-3B', 'task': 'tydi', 'language': 'te', 'budget': 5615, 'Z': 0.3932, 'interpolated': 0.35332988093915946}
+floor max 0.03177197750702909 mean 0.0014038256654718218 case {'model': 'Qwen/Qwen3-4B', 'task': 'tydi', 'language': 'te', 'budget': 4528, 'Z': 0.05710000000000004, 'floor': 0.025328022492970944}
+nearest max 0.03177197750702909 mean 0.0017182991605207475 case {'model': 'Qwen/Qwen3-4B', 'task': 'tydi', 'language': 'te', 'budget': 4528, 'Z': 0.05710000000000004, 'nearest': 0.025328022492970944}
+cost_distribution max 0.014541666494858219 mean 0.0005875418789999046 case {'model': 'Qwen/Qwen3-4B', 'task': 'tydi', 'language': 'te', 'budget': 4528, 'Z': 0.05710000000000004, 'cost_distribution': 0.04255833350514182}
+low <= primary 1120
+interpolated max 0.3321565136886655 mean 0.012552492420387064 case {'model': 'meta-llama/Llama-3.1-8B-Instruct', 'task': 'tydi', 'language': 'te', 'budget': 727, 'Z': 0.8513999999999999, 'interpolated': 0.5192434863113344}
+floor max 0.2299 mean 0.0076891746043917355 case {'model': 'Qwen/Qwen2.5-7B-Instruct', 'task': 'tydi', 'language': 'bn', 'budget': 720, 'Z': 0.7701, 'floor': 1.0}
+nearest max 0.5014 mean 0.013442342653967078 case {'model': 'meta-llama/Llama-3.1-8B-Instruct', 'task': 'tydi', 'language': 'te', 'budget': 727, 'Z': 0.8513999999999999, 'nearest': 0.35}
+cost_distribution max 0.0984399999999992 mean 0.0020170565842931427 case {'model': 'HuggingFaceTB/SmolLM3-3B', 'task': 'tydi', 'language': 'te', 'budget': 842, 'Z': 0.8472, 'cost_distribution': 0.9456399999999991}
+                           model task language  budget  reference   ratio      Z  interpolated  floor  nearest  cost_distribution       U  U_cost_distribution
+meta-llama/Llama-3.1-8B-Instruct tydi       te     727       4847 0.14999 0.8514      0.519243    1.0     0.35           0.856307 0.00149             0.001444
+HuggingFaceTB/SmolLM3-3B xnli global 0.4808
+HuggingFaceTB/SmolLM3-3B xnli within_cluster 1.0
+HuggingFaceTB/SmolLM3-3B xquad global 0.1814
+HuggingFaceTB/SmolLM3-3B xquad within_cluster 0.1966
+Qwen/Qwen2.5-1.5B-Instruct xnli global 0.1402
+Qwen/Qwen2.5-1.5B-Instruct xnli within_cluster 0.2462
+Qwen/Qwen2.5-1.5B-Instruct xquad global 0.4616
+Qwen/Qwen2.5-1.5B-Instruct xquad within_cluster 0.4312
+Qwen/Qwen2.5-7B-Instruct xnli global 0.6912
+Qwen/Qwen2.5-7B-Instruct xnli within_cluster 0.7536
+Qwen/Qwen2.5-7B-Instruct xquad global 0.3974
+Qwen/Qwen2.5-7B-Instruct xquad within_cluster 0.3188
+Qwen/Qwen3-4B xnli global 0.458
+Qwen/Qwen3-4B xnli within_cluster 0.5014
+Qwen/Qwen3-4B xquad global 0.912
+Qwen/Qwen3-4B xquad within_cluster 0.9228
+meta-llama/Llama-3.1-8B-Instruct xnli global 0.4144
+meta-llama/Llama-3.1-8B-Instruct xnli within_cluster 0.4964
+meta-llama/Llama-3.1-8B-Instruct xquad global 0.296
+meta-llama/Llama-3.1-8B-Instruct xquad within_cluster 0.3284
+MIN 0.1402 MIN HOLM 1.0

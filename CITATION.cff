@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Beyond Token Parity: The Price of Linguistic Justice in Large Language Model Services"
+type: software
+authors:
+  - family-names: Sabaa
+    given-names: Mohamed
+    affiliation: Najran University
+version: "1.7-v23"

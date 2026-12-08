@@ -1,0 +1,16 @@
+\begin{table}[t]
+\caption{TyDiQA held-out worst/mean utility in percent for all primary-grid policies.}\label{tab:policies_tydi}
+\centering\scriptsize
+\begin{tabular}{lrrrrr}\toprule
+Policy & Qwen3 & Qwen 1.5B & Qwen 7B & SmolLM3 & Llama 8B \\ \midrule
+equal & 2.32/7.39 & 2.06/5.46 & 2.93/6.29 & 0.89/3.21 & 2.81/7.21 \\
+cost\_proportional & 4.18/5.54 & 2.19/4.17 & 3.63/5.13 & 1.69/2.39 & 4.09/5.30 \\
+cost\_per\_success & 4.67/5.43 & 2.19/3.60 & 3.43/5.10 & 0.81/1.93 & 4.03/5.79 \\
+utilitarian & 0.00/11.47 & 0.00/9.32 & 0.00/9.26 & 0.00/4.27 & 0.00/9.75 \\
+maxmin & 4.67/5.65 & 2.19/3.75 & 3.94/5.22 & 1.26/2.04 & 4.36/5.94 \\
+maxmin\_99pct\_mean & 3.46/7.48 & 1.63/5.62 & 2.91/6.35 & 0.81/3.42 & 3.25/6.92 \\
+aggregate\_same\_solver & 3.20/7.48 & 1.63/5.62 & 2.91/6.35 & 0.71/3.46 & 3.25/6.92 \\
+no\_harm\_calibration & 2.32/7.39 & 2.06/5.46 & 2.93/6.29 & 0.89/3.21 & 2.81/7.21 \\
+robust & 2.32/7.39 & 2.06/5.46 & 2.93/6.29 & 0.89/3.21 & 2.81/7.21 \\
+\bottomrule\end{tabular}
+\end{table}

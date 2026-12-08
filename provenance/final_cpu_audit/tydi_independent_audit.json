@@ -1,0 +1,52 @@
+{
+  "source_revision": "da78f23f9119363459acbaf46bf89426ff26c259",
+  "independently_reconstructed_items": 1800,
+  "matched_prediction_rows": 9000,
+  "overlaps": {
+    "ar": {
+      "cluster_overlap": 0,
+      "exact_context_overlap": 0,
+      "exact_context_question_overlap": 0
+    },
+    "bn": {
+      "cluster_overlap": 0,
+      "exact_context_overlap": 0,
+      "exact_context_question_overlap": 0
+    },
+    "en": {
+      "cluster_overlap": 0,
+      "exact_context_overlap": 0,
+      "exact_context_question_overlap": 0
+    },
+    "fi": {
+      "cluster_overlap": 0,
+      "exact_context_overlap": 0,
+      "exact_context_question_overlap": 0
+    },
+    "id": {
+      "cluster_overlap": 0,
+      "exact_context_overlap": 0,
+      "exact_context_question_overlap": 0
+    },
+    "ko": {
+      "cluster_overlap": 0,
+      "exact_context_overlap": 0,
+      "exact_context_question_overlap": 0
+    },
+    "ru": {
+      "cluster_overlap": 0,
+      "exact_context_overlap": 0,
+      "exact_context_question_overlap": 0
+    },
+    "sw": {
+      "cluster_overlap": 0,
+      "exact_context_overlap": 0,
+      "exact_context_question_overlap": 0
+    },
+    "te": {
+      "cluster_overlap": 0,
+      "exact_context_overlap": 0,
+      "exact_context_question_overlap": 0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "cases": 15,
+  "settings": {
+    "R": 10000,
+    "B": 5000,
+    "P": 4999,
+    "F": 500,
+    "steps": 60,
+    "boot_orders": 48,
+    "perm_orders": 64
+  },
+  "note": "Human annotations not performed; mathematical priority and manuscripts require human review."
+}

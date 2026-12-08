@@ -1,0 +1,354 @@
+[
+  {
+    "model": "HuggingFaceTB/SmolLM3-3B",
+    "task": "tydi",
+    "supported_languages": [
+      "en"
+    ],
+    "excluded": [
+      "ar",
+      "bn",
+      "fi",
+      "id",
+      "ko",
+      "ru",
+      "sw",
+      "te"
+    ],
+    "status": "Fewer than two declared supported languages; no fairness comparison."
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM3-3B",
+    "task": "xnli",
+    "supported_languages": [
+      "de",
+      "en",
+      "es",
+      "fr"
+    ],
+    "excluded": [
+      "ar",
+      "bg",
+      "el",
+      "hi",
+      "ru",
+      "sw",
+      "th",
+      "tr",
+      "ur",
+      "vi",
+      "zh"
+    ],
+    "equal": {
+      "utility": [
+        0.048463,
+        0.0638065,
+        0.049857,
+        0.0510225
+      ],
+      "worst": 0.048463,
+      "mean": 0.05328725,
+      "risk_max": 0.0,
+      "risk_mean": 0.0,
+      "credits": [
+        3681,
+        3681,
+        3681,
+        3681
+      ],
+      "allocated": 14724,
+      "spend": [
+        3585.7529,
+        3601.1843,
+        3589.2889,
+        3585.9227
+      ]
+    },
+    "policy": {
+      "utility": [
+        0.0517775,
+        0.054944,
+        0.053268,
+        0.0510225
+      ],
+      "worst": 0.0510225,
+      "mean": 0.052753,
+      "risk_max": 0.0,
+      "risk_mean": 0.0,
+      "credits": [
+        3926,
+        3190,
+        3926,
+        3681
+      ],
+      "allocated": 14723,
+      "spend": [
+        3830.4277,
+        3102.119,
+        3835.7783,
+        3585.9227
+      ]
+    },
+    "delta": [
+      0.0025594999999999993,
+      -0.00053425,
+      0.0
+    ]
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM3-3B",
+    "task": "xquad",
+    "supported_languages": [
+      "de",
+      "en",
+      "es"
+    ],
+    "excluded": [
+      "ar",
+      "el",
+      "hi",
+      "ru",
+      "th",
+      "tr",
+      "vi",
+      "zh"
+    ],
+    "equal": {
+      "utility": [
+        0.0294005,
+        0.0268085,
+        0.0198925
+      ],
+      "worst": 0.0198925,
+      "mean": 0.025367166666666663,
+      "risk_max": 0.00880000000000003,
+      "risk_mean": 0.0037000000000000366,
+      "credits": [
+        8293,
+        8293,
+        8293
+      ],
+      "allocated": 24879,
+      "spend": [
+        8060.3687,
+        8117.6082,
+        8063.038
+      ]
+    },
+    "policy": {
+      "utility": [
+        0.026456,
+        0.0268085,
+        0.0219285
+      ],
+      "worst": 0.0219285,
+      "mean": 0.02506433333333333,
+      "risk_max": 0.0050000000000000044,
+      "risk_mean": 0.002766666666666695,
+      "credits": [
+        7463,
+        8293,
+        9122
+      ],
+      "allocated": 24878,
+      "spend": [
+        7229.2097,
+        8117.6082,
+        8891.609
+      ]
+    },
+    "delta": [
+      0.0020359999999999996,
+      -0.00030283333333333204,
+      -0.0038000000000000256
+    ]
+  },
+  {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "task": "tydi",
+    "supported_languages": [
+      "en"
+    ],
+    "excluded": [
+      "ar",
+      "bn",
+      "fi",
+      "id",
+      "ko",
+      "ru",
+      "sw",
+      "te"
+    ],
+    "status": "Fewer than two declared supported languages; no fairness comparison."
+  },
+  {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "task": "xnli",
+    "supported_languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "th"
+    ],
+    "excluded": [
+      "ar",
+      "bg",
+      "el",
+      "ru",
+      "sw",
+      "tr",
+      "ur",
+      "vi",
+      "zh"
+    ],
+    "equal": {
+      "utility": [
+        0.055652,
+        0.066592,
+        0.055257,
+        0.0540455,
+        0.038285,
+        0.043392
+      ],
+      "worst": 0.038285,
+      "mean": 0.05220391666666666,
+      "risk_max": 0.0,
+      "risk_mean": 0.0,
+      "credits": [
+        2844,
+        2844,
+        2844,
+        2844,
+        2844,
+        2844
+      ],
+      "allocated": 17064,
+      "spend": [
+        2776.5673,
+        2783.012,
+        2777.294,
+        2773.8247,
+        2756.6198,
+        2764.3853
+      ]
+    },
+    "policy": {
+      "utility": [
+        0.0443345,
+        0.087079,
+        0.044015,
+        0.043018,
+        0.0460905,
+        0.04784
+      ],
+      "worst": 0.043018,
+      "mean": 0.052062833333333336,
+      "risk_max": 0.0,
+      "risk_mean": 0.0,
+      "credits": [
+        2275,
+        3697,
+        2275,
+        2275,
+        3412,
+        3128
+      ],
+      "allocated": 17062,
+      "spend": [
+        2207.8953,
+        3636.0959,
+        2208.908,
+        2203.8649,
+        3326.0399,
+        3049.8126
+      ]
+    },
+    "delta": [
+      0.004733000000000001,
+      -0.0001410833333333264,
+      0.0
+    ]
+  },
+  {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "task": "xquad",
+    "supported_languages": [
+      "de",
+      "en",
+      "es",
+      "hi",
+      "th"
+    ],
+    "excluded": [
+      "ar",
+      "el",
+      "ru",
+      "tr",
+      "vi",
+      "zh"
+    ],
+    "equal": {
+      "utility": [
+        0.0546125,
+        0.0898475,
+        0.0536325,
+        0.0347255,
+        0.0434085
+      ],
+      "worst": 0.0347255,
+      "mean": 0.0552453,
+      "risk_max": 9.999999999998899e-05,
+      "risk_mean": 1.9999999999997796e-05,
+      "credits": [
+        8394,
+        8394,
+        8394,
+        8394,
+        8394
+      ],
+      "allocated": 41970,
+      "spend": [
+        8190.8886,
+        8251.3731,
+        8201.7879,
+        8100.5047,
+        8124.9062
+      ]
+    },
+    "policy": {
+      "utility": [
+        0.0407785,
+        0.105057,
+        0.0491275,
+        0.0435995,
+        0.039721
+      ],
+      "worst": 0.039721,
+      "mean": 0.0556567,
+      "risk_max": 0.0,
+      "risk_mean": 0.0,
+      "credits": [
+        6295,
+        9793,
+        7694,
+        10492,
+        7694
+      ],
+      "allocated": 41968,
+      "spend": [
+        6090.9301,
+        9651.4138,
+        7503.6347,
+        10194.1202,
+        7427.6656
+      ]
+    },
+    "delta": [
+      0.0049955,
+      0.0004114000000000062,
+      -9.999999999998899e-05
+    ]
+  }
+]

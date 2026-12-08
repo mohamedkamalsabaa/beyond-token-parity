@@ -1,0 +1,31 @@
+{
+  "release": "1.7-v23",
+  "original_archive_files": 166,
+  "original_files_unchanged": 160,
+  "original_files_updated": [
+    ".gitignore",
+    "CITATION.cff",
+    "README.md",
+    "checks/risk_baselines.py",
+    "requirements.txt",
+    "SHA256SUMS"
+  ],
+  "extension_files_preserved": 21,
+  "original_code_hashes_verified": 17,
+  "figures": {
+    "source": "V23 Overleaf ZIP",
+    "missing_from_original_archive": 4,
+    "old_hashes_not_claimed": true
+  },
+  "checks": {
+    "original_six_test_programs": "passed",
+    "independent_math_checks": "2400 case groups passed",
+    "risk_extension_exhaustive": "160 synthetic comparisons passed",
+    "original_numeric_audit": "575 printed cells; 90 sampled re-executions; 40 leave-one-article-out refits",
+    "risk_extension_reexecution": "passed; seven extension CSVs compared with archived values, absolute tolerance 1e-9",
+    "original_baseline_and_paired_permutation": "recomputed and compared with archives",
+    "risk_table": "60 numeric cells; 300 policy evaluations; 20 error summaries; 180 bootstrap intervals checked",
+    "original_audit_csvs": "four reproduced files compared with extension audit copies"
+  },
+  "scope": "CPU numerical reproduction only; no new GPU inference, no human annotation; redistribution approval remains pending."
+}

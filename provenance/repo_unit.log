@@ -1,0 +1,14 @@
+TEST test_core
+500 independent exhaustive checks passed
+TEST test_runner
+Data alignment, article split, scoring, checkpoint export tests passed.
+TEST test_full_audit
+720 replay / weighted MILP comparisons passed
+End-to-end synthetic audit passed
+TEST test_meter_audit
+1045 exact low-budget comparisons passed; Unicode, raw ledger, tariff and delivery checks passed.
+TEST test_theory_extra
+309 extra exact/synthetic theory checks passed
+TEST test_expansion
+PASS: JSON/Parquet fixture sampling equivalence and provenance (mocked reader).
+PASS: 130 randomized/exhaustive mathematical cases, replay/reservation equivalence, SQuAD and XNLI scoring, synthetic TyDi format.

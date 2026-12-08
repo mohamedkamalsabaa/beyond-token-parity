@@ -1,0 +1,51 @@
+model,task,arm,rows,cap,dtype,revision,gpu,truncated
+Qwen/Qwen2.5-1.5B-Instruct,xquad,arabic,400,48,torch.float32,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,Tesla T4,28
+HuggingFaceTB/SmolLM3-3B,xquad,arabic,400,48,float16,a07cc9a04f16550a088caea529712d1d335b0ac1,Tesla T4,131
+Qwen/Qwen2.5-1.5B-Instruct,xnli,arabic,400,8,torch.float32,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,Tesla T4,0
+HuggingFaceTB/SmolLM3-3B,xnli,arabic,400,8,float16,a07cc9a04f16550a088caea529712d1d335b0ac1,Tesla T4,173
+Qwen/Qwen3-4B,xnli,arabic,400,8,float16,1cfa9a7208912126459214e8b04321603b3df60c,Tesla T4,0
+Qwen/Qwen3-4B,xquad,arabic,400,48,float16,1cfa9a7208912126459214e8b04321603b3df60c,Tesla T4,24
+Qwen/Qwen2.5-1.5B-Instruct,xquad,english,4400,48,torch.float32,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,Tesla T4,143
+HuggingFaceTB/SmolLM3-3B,xquad,english,4400,48,float16,a07cc9a04f16550a088caea529712d1d335b0ac1,Tesla T4,459
+Qwen/Qwen2.5-1.5B-Instruct,xnli,english,6000,8,torch.float32,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,Tesla T4,0
+HuggingFaceTB/SmolLM3-3B,xnli,english,6000,8,float16,a07cc9a04f16550a088caea529712d1d335b0ac1,Tesla T4,6000
+Qwen/Qwen3-4B,xnli,english,6000,8,float16,1cfa9a7208912126459214e8b04321603b3df60c,Tesla T4,33
+Qwen/Qwen3-4B,xquad,english,4400,48,float16,1cfa9a7208912126459214e8b04321603b3df60c,Tesla T4,109
+HuggingFaceTB/SmolLM3-3B,tydi,english,1800,48,float16,a07cc9a04f16550a088caea529712d1d335b0ac1,['NVIDIA GeForce RTX 4090'],324
+HuggingFaceTB/SmolLM3-3B,xnli,constrained,1500,1,float16,a07cc9a04f16550a088caea529712d1d335b0ac1,['NVIDIA GeForce RTX 4090'],0
+Qwen/Qwen2.5-1.5B-Instruct,tydi,english,1800,48,float32,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,['NVIDIA GeForce RTX 4090'],33
+Qwen/Qwen2.5-1.5B-Instruct,xnli,constrained,1500,1,float32,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,['NVIDIA GeForce RTX 4090'],0
+Qwen/Qwen2.5-7B-Instruct,tydi,english,1800,48,float16,a09a35458c702b33eeacc393d103063234e8bc28,['NVIDIA GeForce RTX 4090'],95
+Qwen/Qwen2.5-7B-Instruct,xnli,arabic,400,8,float16,a09a35458c702b33eeacc393d103063234e8bc28,['NVIDIA GeForce RTX 4090'],0
+Qwen/Qwen2.5-7B-Instruct,xnli,cap_arabic,40,32,float16,a09a35458c702b33eeacc393d103063234e8bc28,['NVIDIA GeForce RTX 4090'],0
+Qwen/Qwen2.5-7B-Instruct,xnli,cap_english,600,32,float16,a09a35458c702b33eeacc393d103063234e8bc28,['NVIDIA GeForce RTX 4090'],0
+Qwen/Qwen2.5-7B-Instruct,xnli,constrained,1500,1,float16,a09a35458c702b33eeacc393d103063234e8bc28,['NVIDIA GeForce RTX 4090'],0
+Qwen/Qwen2.5-7B-Instruct,xnli,english,6000,8,float16,a09a35458c702b33eeacc393d103063234e8bc28,['NVIDIA GeForce RTX 4090'],0
+Qwen/Qwen2.5-7B-Instruct,xquad,arabic,400,48,float16,a09a35458c702b33eeacc393d103063234e8bc28,['NVIDIA GeForce RTX 4090'],32
+Qwen/Qwen2.5-7B-Instruct,xquad,cap_arabic,40,96,float16,a09a35458c702b33eeacc393d103063234e8bc28,['NVIDIA GeForce RTX 4090'],0
+Qwen/Qwen2.5-7B-Instruct,xquad,cap_english,440,96,float16,a09a35458c702b33eeacc393d103063234e8bc28,['NVIDIA GeForce RTX 4090'],4
+Qwen/Qwen2.5-7B-Instruct,xquad,english,4400,48,float16,a09a35458c702b33eeacc393d103063234e8bc28,['NVIDIA GeForce RTX 4090'],237
+Qwen/Qwen3-4B,tydi,english,1800,48,float16,1cfa9a7208912126459214e8b04321603b3df60c,['NVIDIA GeForce RTX 4090'],52
+Qwen/Qwen3-4B,xnli,constrained,1500,1,float16,1cfa9a7208912126459214e8b04321603b3df60c,['NVIDIA GeForce RTX 4090'],0
+meta-llama/Llama-3.1-8B-Instruct,tydi,english,1800,48,float16,0e9e39f249a16976918f6564b8830bc894c89659,['NVIDIA GeForce RTX 4090'],26
+meta-llama/Llama-3.1-8B-Instruct,xnli,arabic,400,8,float16,0e9e39f249a16976918f6564b8830bc894c89659,['NVIDIA GeForce RTX 4090'],107
+meta-llama/Llama-3.1-8B-Instruct,xnli,cap_arabic,40,32,float16,0e9e39f249a16976918f6564b8830bc894c89659,['NVIDIA GeForce RTX 4090'],7
+meta-llama/Llama-3.1-8B-Instruct,xnli,cap_english,600,32,float16,0e9e39f249a16976918f6564b8830bc894c89659,['NVIDIA GeForce RTX 4090'],20
+meta-llama/Llama-3.1-8B-Instruct,xnli,constrained,1500,1,float16,0e9e39f249a16976918f6564b8830bc894c89659,['NVIDIA GeForce RTX 4090'],0
+meta-llama/Llama-3.1-8B-Instruct,xnli,english,6000,8,float16,0e9e39f249a16976918f6564b8830bc894c89659,['NVIDIA GeForce RTX 4090'],279
+meta-llama/Llama-3.1-8B-Instruct,xquad,arabic,400,48,float16,0e9e39f249a16976918f6564b8830bc894c89659,['NVIDIA GeForce RTX 4090'],2
+meta-llama/Llama-3.1-8B-Instruct,xquad,cap_arabic,40,96,float16,0e9e39f249a16976918f6564b8830bc894c89659,['NVIDIA GeForce RTX 4090'],0
+meta-llama/Llama-3.1-8B-Instruct,xquad,cap_english,440,96,float16,0e9e39f249a16976918f6564b8830bc894c89659,['NVIDIA GeForce RTX 4090'],0
+meta-llama/Llama-3.1-8B-Instruct,xquad,english,4400,48,float16,0e9e39f249a16976918f6564b8830bc894c89659,['NVIDIA GeForce RTX 4090'],27
+Qwen/Qwen3-4B,xnli,prior_cap_english,600,32,torch.float16,1cfa9a7208912126459214e8b04321603b3df60c,Tesla T4,6
+Qwen/Qwen2.5-1.5B-Instruct,xnli,prior_cap_english,600,32,torch.float32,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,Tesla T4,0
+HuggingFaceTB/SmolLM3-3B,xquad,prior_cap_english,440,96,torch.float16,a07cc9a04f16550a088caea529712d1d335b0ac1,Tesla T4,14
+Qwen/Qwen3-4B,xquad,prior_cap_english,440,96,torch.float16,1cfa9a7208912126459214e8b04321603b3df60c,Tesla T4,3
+HuggingFaceTB/SmolLM3-3B,xnli,prior_cap_english,600,32,torch.float16,a07cc9a04f16550a088caea529712d1d335b0ac1,Tesla T4,600
+Qwen/Qwen2.5-1.5B-Instruct,xquad,prior_cap_english,440,96,torch.float32,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,Tesla T4,9
+Qwen/Qwen3-4B,xnli,prior_cap_arabic,40,32,torch.float16,1cfa9a7208912126459214e8b04321603b3df60c,Tesla T4,0
+Qwen/Qwen2.5-1.5B-Instruct,xnli,prior_cap_arabic,40,32,torch.float32,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,Tesla T4,0
+HuggingFaceTB/SmolLM3-3B,xquad,prior_cap_arabic,40,96,torch.float16,a07cc9a04f16550a088caea529712d1d335b0ac1,Tesla T4,4
+Qwen/Qwen3-4B,xquad,prior_cap_arabic,40,96,torch.float16,1cfa9a7208912126459214e8b04321603b3df60c,Tesla T4,0
+HuggingFaceTB/SmolLM3-3B,xnli,prior_cap_arabic,40,32,torch.float16,a07cc9a04f16550a088caea529712d1d335b0ac1,Tesla T4,15
+Qwen/Qwen2.5-1.5B-Instruct,xquad,prior_cap_arabic,40,96,torch.float32,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,Tesla T4,0

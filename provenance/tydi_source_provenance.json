@@ -1,0 +1,19 @@
+{
+  "repo": "google-research-datasets/tydiqa",
+  "revision": "da78f23f9119363459acbaf46bf89426ff26c259",
+  "config": "secondary_task",
+  "split_mapping": {
+    "train": "calibration",
+    "validation": "test"
+  },
+  "files": {
+    "train": {
+      "name": "tydiqa-goldp-train-da78f23.parquet",
+      "sha256": "8139944554bcd89f6c4b167b93c9a63ec44a6d97b8caebe049061f78fcc0e786"
+    },
+    "dev": {
+      "name": "tydiqa-goldp-dev-da78f23.parquet",
+      "sha256": "38760fbfc8fa4d0765026d56cfbb65a39231ad8cf5afef40f9c962a26bd3f94d"
+    }
+  }
+}

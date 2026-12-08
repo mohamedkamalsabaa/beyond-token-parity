@@ -1,0 +1,13 @@
+{
+  "R": 10000,
+  "B": 5000,
+  "P": 4999,
+  "F": 500,
+  "steps": 60,
+  "boot_orders": 48,
+  "perm_orders": 64,
+  "ledger": "a44f6274970a73dff227a00a0fa0e438a6bcdebba71dcd2d415f06318707ecb3",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3"
+}
